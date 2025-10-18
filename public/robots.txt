@@ -1,0 +1,30 @@
+# VoiceFlow Text-to-Speech Platform
+# Robots.txt - Updated October 18, 2025
+
+# Allow all search engines to crawl public pages
+User-agent: *
+Allow: /
+Allow: /text-to-speech
+Allow: /register
+
+# Block private/authenticated pages from indexing
+Disallow: /dashboard
+Disallow: /login
+Disallow: /api-settings
+Disallow: /profile
+Disallow: /password
+
+# Block admin areas (if any)
+Disallow: /admin
+
+# Block storage directory (audio files are OK to link directly)
+# Allow: /storage/audio/
+
+# Sitemap location (for Google, Bing, and other search engines)
+Sitemap: https://voiceflow-texttospeech.com/sitemap.xml
+
+# Alternative local sitemap URL
+Sitemap: https://voiceflow-texttospeech.com/sitemap.xml
+
+# Crawl delay (optional - prevents aggressive crawling)
+# Crawl-delay: 1
